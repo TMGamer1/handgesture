@@ -1,0 +1,93 @@
+{
+  "camera": {
+    "index": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 60,
+    "mirror": true
+  },
+  "tracking": {
+    "enabled": true,
+    "hand": "either",
+    "sensitivity": 1.35,
+    "smoothing": 1.0,
+    "jump_limit_px": 220.0,
+    "lost_timeout_s": 0.4,
+    "region": {
+      "left": 0.12,
+      "right": 0.12,
+      "top": 0.14,
+      "bottom": 0.12
+    },
+    "show_landmarks": true,
+    "show_palm_center": true
+  },
+  "gestures": {
+    "hold_ms": 120,
+    "cooldown_ms": 450,
+    "enabled": {
+      "open_palm": true,
+      "fist": false,
+      "index_point": true,
+      "pinch": false,
+      "right_click": true,
+      "three_fingers": true,
+      "four_fingers": true,
+      "thumbs_up": true,
+      "thumbs_down": true,
+      "peace": true,
+      "swipe_left": true,
+      "swipe_right": true,
+      "ok_sign": true,
+      "rock_sign": true,
+      "five_fingers": true,
+      "two_hand_pinch": true,
+      "thumb_left": true,
+      "thumb_right": true
+    },
+    "mapping": {
+      "open_palm": "media_play_pause",
+      "fist": "media_stop",
+      "index_point": "cursor_mode",
+      "pinch": "left_click",
+      "right_click": "left_click",
+      "three_fingers": "scroll_up",
+      "four_fingers": "scroll_down",
+      "thumbs_up": "volume_up",
+      "thumbs_down": "volume_down",
+      "peace": "screenshot",
+      "swipe_left": "previous_action",
+      "swipe_right": "next_action",
+      "ok_sign": "enter",
+      "rock_sign": "fullscreen",
+      "five_fingers": "show_desktop",
+      "two_hand_pinch": "zoom",
+      "thumb_left": "snap_left",
+      "thumb_right": "snap_right"
+    },
+    "thresholds": {
+      "pinch_ratio": 0.55,
+      "finger_reach": 1.9,
+      "thumb_reach": 1.55,
+      "five_spread_deg": 28.0,
+      "peace_spread_deg": 12.0
+    },
+    "swipe": {
+      "window_ms": 220,
+      "distance": 0.16,
+      "max_vertical": 0.16,
+      "cooldown_ms": 700
+    }
+  },
+  "actions": {
+    "scroll_clicks": 3,
+    "zoom_step": 0.018,
+    "screenshot_dir": ""
+  },
+  "recognition": {
+    "num_hands": 2,
+    "min_detection_confidence": 0.6,
+    "min_presence_confidence": 0.6,
+    "min_tracking_confidence": 0.6
+  }
+}
